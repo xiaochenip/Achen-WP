@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 引入Terrakota sans字体 */
+@font-face {
+  font-family: 'Terrakota sans';
+  src: url('../assets/fonts/Terrakota sans.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  padding: 20px 0;
+}

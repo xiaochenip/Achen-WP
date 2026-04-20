@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue测试</title>
+    <script src="https://unpkg.com/vue@3"></script>
+  </head>
+  <body>
+    <div id="app">
+      <h1>{{ message }}</h1>
+    </div>
+    <script>
+      const app = Vue.createApp({
+        data() {
+          return {
+            message: 'Vue应用正常工作！'
+          }
+        }
+      })
+      app.mount('#app')
+    </script>
+  </body>
+</html>
